@@ -57,6 +57,8 @@
 
 [Epieos, the ultimate OSINT tool for email search -- holehe is CLI LINUX](https://epieos.com/)
 
+[UserSearch](https://usersearch.com/) — Email, username and phone searches with premium OSINT data from multiple providers in one platform. Full access requires an account and premium data is paid.
+
 [Lampyre osint](https://account.lampyre.io/data-lookup)
 
 [Have I Been Pwned: Check if your email has been compromised in a data breach](https://haveibeenpwned.com/)
